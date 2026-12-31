@@ -34,6 +34,7 @@ export default async function Home() {
             <div className="hero-actions">
               <a className="button button-primary" href="#projects">View projects <ArrowDownRight size={16} aria-hidden="true" /></a>
               <a className="button button-quiet" href={`mailto:${profile.email}`}>Contact <ArrowUpRight size={15} aria-hidden="true" /></a>
+              <a className="button button-quiet" href="/jack-bingen-resume.pdf" download>Resume PDF <ArrowDown size={15} aria-hidden="true" /></a>
             </div>
             <div className="hero-meta"><span><MapPin size={15} aria-hidden="true" /> {profile.location}</span><span className="meta-divider" /><span>UNC Chapel Hill · Class of 2027</span></div>
           </div>
@@ -67,7 +68,7 @@ export default async function Home() {
             </Reveal>
             <div className="project-grid">
               {publishedProjects.map((project, index) => {
-                const projectHref = project.data.href || profile.github
+                const projectHref = project.data.href
                 return (
                   <Reveal className={`project-card ${project.data.featured ? 'project-featured' : ''}`} key={project.slug}>
                     <div className="project-card-top"><span className="project-category">{project.data.category}</span><span className="project-index font-mono">0{index + 1}</span></div>
@@ -75,7 +76,7 @@ export default async function Home() {
                     <h3>{project.title}</h3>
                     <p className="project-description">{project.data.description}</p>
                     <div className="tag-list">{project.data.stack.map((tag) => <span className="tag" key={tag}>{tag}</span>)}</div>
-                    <a className="project-link" href={projectHref} target="_blank" rel="noreferrer" aria-label={`View code for ${project.title}`}>View Code <ArrowUpRight size={15} aria-hidden="true" /></a>
+                    {projectHref ? <a className="project-link" href={projectHref} target="_blank" rel="noreferrer" aria-label={`View code for ${project.title}`}>View Code <ArrowUpRight size={15} aria-hidden="true" /></a> : null}
                   </Reveal>
                 )
               })}
