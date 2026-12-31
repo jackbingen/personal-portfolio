@@ -112,12 +112,11 @@ button { font: inherit; }
 .experience-section { display: grid; grid-template-columns: .75fr 1.25fr; gap: 64px; }
 .experience-section .section-heading { margin: 0; }
 .experience-list { border-top: 1px solid var(--line); }
-.experience-row { display: grid; grid-template-columns: 125px 1fr 20px; gap: 20px; padding: 23px 0; border-bottom: 1px solid var(--line); }
+.experience-row { display: grid; grid-template-columns: 125px 1fr; gap: 20px; padding: 23px 0; border-bottom: 1px solid var(--line); }
 .experience-period { padding-top: 2px; color: var(--muted); font-size: 14px; }
 .experience-main h3 { margin: 0; font-size: 16px; font-weight: 600; letter-spacing: -.02em; }
 .experience-main > p { margin: 3px 0 0; color: var(--accent); font-size: 14px; }
 .experience-description { display: block; max-width: 470px; margin-top: 11px; color: var(--muted); font-size: 14px; line-height: 1.65; }
-.experience-arrow { margin-top: 2px; color: var(--muted); }
 .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; }
 .skill-group { padding-top: 16px; border-top: 1px solid var(--line); }
 .skill-group h3 { margin: 0 0 18px; color: var(--muted); font-size: 14px; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; }
@@ -190,10 +189,9 @@ button { font: inherit; }
   .section-aside { margin-top: 14px; }
   .project-grid { grid-template-columns: 1fr; }
   .project-card { min-height: 322px; padding: 23px; }
-  .experience-row { grid-template-columns: 1fr 20px; gap: 7px 12px; }
-  .experience-period { grid-column: 1 / -1; }
+  .experience-row { grid-template-columns: 1fr; gap: 7px 12px; }
+  .experience-period { grid-column: 1; }
   .experience-main { grid-column: 1; }
-  .experience-arrow { grid-column: 2; grid-row: 2; }
   .skills-grid { grid-template-columns: 1fr; gap: 24px; }
   .contact-inner { display: block; }
   .contact-links { margin-top: 42px; padding-top: 25px; border-top: 1px solid color-mix(in srgb, var(--background) 19%, var(--primary)); }

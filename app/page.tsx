@@ -89,7 +89,6 @@ export default async function Home() {
               <Reveal className="experience-row" key={item.slug}>
                 <span className="experience-period">{item.data.period}</span>
                 <div className="experience-main"><h3>{item.data.role}</h3><p>{item.data.organization}</p><span className="experience-description">{item.data.description}</span></div>
-                <ArrowUpRight className="experience-arrow" size={17} aria-hidden="true" />
               </Reveal>
             ))}
           </div>
