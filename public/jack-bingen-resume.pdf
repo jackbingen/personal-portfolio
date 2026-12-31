@@ -1,0 +1,74 @@
+
+
+Jack Bingen
+Morrisville, NC| 919-302-1006| jackbingen7@gmail.com| linkedin.com/in/jack-bingen| GitHub:  github.com/jackbingen
+Education
+University of North Carolina at Chapel HillChapel Hill, NC
+B.A. in Economics, Minor in Data Science| GPA: 3.7 / 4.0August 2025 - May 2027
+•
+Activities:  Carolina Analytics & Data Science (CADS), Carolina Economics Club (CEC)
+Wake Technical Community CollegeRaleigh, NC
+Associate in Arts; Associate in Science| GPA: 3.9 / 4.0August 2023 - May 2025
+Experience
+Independent Digital Media PlatformNovember 2020 - Present
+Founder & Analytics StrategistRemote
+•
+Built a Python data pipeline using pandas to clean and analyze historical post metrics from a 150K+ follower account,
+finding the top audience engagement times that was then used in order to increase average impressions by 30%+.
+•
+Tracked audience growth, engagement, retention curves, viewership trends, and algorithm changes across various platforms
+reaching 1.45M+ combined followers to help guide content distribution and improve their performance.
+•
+Measured revenue-sharing and sponsorship ROI to optimize monetization and the overall analytics effectiveness.
+Wegmans Food MarketsSeptember 2023 - August 2025
+Customer Service AssociateMorrisville, NC
+•
+Resolved customer issues weekly in a fast-paced environment, developing strong communication and conflict resolving skills.
+•
+Awarded Wegmans Employee Scholarship (2023 & 2024) for academic achievement and workplace excellence.
+Projects
+3-Statement Financial Model & DCF Valuation - Micron (MU)| Python & ExcelNovember 2026
+•
+Built a fully put together 3-statement model (income statement, balance sheet, cash flow) covering FY2024–FY2026 actuals
+and FY2027–FY2033 forecasts, with Bull/Base/Bear scenarios driven mainly by mid-cycle gross margin assumptions.
+•
+Developed a DCF valuation (WACC 12.2%, 3% terminal growth) including sensitivity analysis, generated scenario valuations
+of$1,697 (Bull),$876 (Base), and$409 (Bear) per share.
+•
+Implemented the model in Python (mu
+model.py) to generate a formula-driven Excel workbook with scenario switching.
+github.com/jackbingen/MU3StatementDCF
+Portfolio Construction & Asset Allocation Analyzer| PythonOctober 2026
+•
+Implemented a walk-forward backtest of five strategies (60/40, equal weight, minimum variance, maximum Sharpe, risk
+parity) across a multi-asset ETF universe (SPY, AGG, TLT, etc.)  with quarterly rebalancing and 10 bp transaction costs.
+•
+Calculated performance/risk metrics including CAGR, volatility, Sharpe, Sortino, max drawdown, Calmar, VaR, and CVaR.
+•
+Generated outputs for metrics, weights, efficient frontier, growth, drawdowns, and correlations.
+github.com/jackbingen/portfolio-constructor-and-allocation-analyzer
+Bitcoin Performance Dashboard| Power BIJune 2025
+•
+Built an interactive investment performance dashboard tracking daily returns, YTD performance, etc.  using Power BI.
+•
+Analyzed performance data to evaluate Bitcoin as an investment, presented findings to the UNC School of Data Science.
+NVDA vs. AMD Daily Returns Analysis| RSeptember 2024
+•
+Analyzed historical returns, volatility, and correlation between NVIDIA and AMD using time-series methods to evaluate their
+relative risk and return characteristics.  Found AMD was undervalued at$89, it rose to over$600 in the following 2 years.
+Digital Marketing Consulting Agency (Appstract Agency)| Founder & LeadJanuary 2021 – December 2022
+•
+Founded a consulting agency connecting blockchain companies with digital creators, managed client relationships, tracked
+campaign performance and retainers, and analyzed profitability of specific campaigns, generating$110,000+ in profit.
+Technical Skills
+Languages:  Python, R, SQL, STATA, JavaScript, HTML/CSS
+Libraries:  pandas, numpy, matplotlib, seaborn, scipy, tidyverse
+Tools:  Power BI, Excel (advanced analysis, PivotTables & financial modeling), Git, Jupyter, VS Code, Google Colab
+Financial & Analytical:  Financial modeling (3-statement & DCF), portfolio construction & backtesting, KPI tracking,
+performance metrics, investment analysis, data visualization, dashboard development
+Certifications
+Securities Industry Essentials (SIE)FINRA
+Passed ExamJuly 2026
+•
+Knowledge of Capital Markets, Investment Products and Associated Risks, Trading Practices, Customer Account
+Regulations, Prohibited Activities, and the United States Securities Regulatory Framework.
