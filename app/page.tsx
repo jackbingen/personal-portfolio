@@ -32,7 +32,7 @@ export default async function Home() {
             <p className="hero-summary">Building analytical tools and financial models while studying Economics and Data Science at UNC Chapel Hill.</p>
             <div className="hero-actions">
               <a className="button button-primary" href="#projects">View projects <ArrowDownRight size={16} aria-hidden="true" /></a>
-              <a className="button button-quiet" href={`mailto:${profile.email}`}>Contact <ArrowUpRight size={15} aria-hidden="true" /></a>
+              <a className="button button-quiet" href={profile.linkedin} target="_blank" rel="noopener noreferrer">Contact <ArrowUpRight size={15} aria-hidden="true" /></a>
               <a className="button button-quiet" href="/jack-bingen-resume.pdf" download>Resume PDF <ArrowDown size={15} aria-hidden="true" /></a>
             </div>
             <div className="hero-meta"><span><MapPin size={15} aria-hidden="true" /> {profile.location}</span><span className="meta-divider" /><span>UNC Chapel Hill · Class of 2027</span></div>
