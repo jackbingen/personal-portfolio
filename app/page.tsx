@@ -83,7 +83,7 @@ export default async function Home() {
         </section>
 
         <section className="section-wrap section-block experience-section" id="experience">
-          <Reveal className="section-heading"><p className="eyebrow">Experience</p><h2>Learning by doing.</h2></Reveal>
+          <Reveal className="section-heading"><p className="eyebrow">Experience</p><h2>Learn by doing.</h2></Reveal>
           <div className="experience-list">
             {publishedExperience.map((item) => (
               <Reveal className="experience-row" key={item.slug}>
