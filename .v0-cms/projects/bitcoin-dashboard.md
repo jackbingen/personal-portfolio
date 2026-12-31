@@ -1,6 +1,7 @@
 ---
 title: Bitcoin Performance Dashboard
-description: Built an interactive Power BI dashboard tracking daily returns and year-to-date performance; analyzed Bitcoin as an investment and presented findings to the UNC School of Data Science.
+description: Power BI dashboard tracking Bitcoin daily returns and year-to-date performance, built to assess its investment profile and present findings to the UNC School of Data Science.
+href: https://github.com/jackbingen/btc_performance_dashboard
 date: '2026-12-30'
 status: published
 tags: [Data Visualization, Markets]

@@ -27,7 +27,6 @@ export default async function Home() {
       <main>
         <section className="hero section-wrap" id="home">
           <div className="hero-copy">
-            <p className="eyebrow"><span className="status-dot" /> Open to opportunities · May 2027</p>
             <h1>{profile.name}<span className="name-period">.</span></h1>
             <p className="hero-title">{profile.headline}</p>
             <p className="hero-summary">Building analytical tools and financial models while studying Economics and Data Science at UNC Chapel Hill.</p>
@@ -39,7 +38,6 @@ export default async function Home() {
             <div className="hero-meta"><span><MapPin size={15} aria-hidden="true" /> {profile.location}</span><span className="meta-divider" /><span>UNC Chapel Hill · Class of 2027</span></div>
           </div>
           <div className="hero-portrait-wrap">
-            <div className="portrait-index">PROFILE / 01</div>
             <ProfilePhoto className="hero-photo" />
             <div className="portrait-caption"><span className="caption-rule" /> Economics · Data · Markets</div>
           </div>
@@ -115,7 +113,7 @@ export default async function Home() {
 
         <section className="contact-section" id="contact">
           <div className="section-wrap contact-inner">
-            <Reveal><p className="eyebrow">Let’s connect</p><h2>Good analysis starts<br />with a conversation.</h2><p className="contact-note">Interested in finance, analytics, or a thoughtful new challenge? I’d be glad to hear from you.</p><a className="button button-primary contact-button" href={`mailto:${profile.email}`}>Say hello <ArrowUpRight size={16} aria-hidden="true" /></a></Reveal>
+            <Reveal><p className="eyebrow">Let’s connect</p><h2>Good analysis starts<br />with a conversation.</h2><p className="contact-note">Interested in finance, analytics, or a thoughtful new challenge? I’d be glad to hear from you.</p><a className="button button-primary contact-button" href={profile.linkedin} target="_blank" rel="noreferrer">Say hello <ArrowUpRight size={16} aria-hidden="true" /></a></Reveal>
             <div className="contact-links"><a href={`mailto:${profile.email}`}>{profile.email}<ArrowUpRight size={14} aria-hidden="true" /></a><a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn<ArrowUpRight size={14} aria-hidden="true" /></a><a href={profile.github} target="_blank" rel="noreferrer">GitHub<ArrowUpRight size={14} aria-hidden="true" /></a></div>
           </div>
         </section>
